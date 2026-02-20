@@ -21,8 +21,8 @@ public class Cons implements ImmutableList {
 
     // joins two immutable lists and returns the head of the new list
     public ImmutableList append(final ImmutableList other){
-        tail.append(other);
-        return this;
+        Cons NewList = new Cons(this.head, tail.append(other));
+        return NewList;
     }
 
     //returns true if the current list contains given value, false otherwise

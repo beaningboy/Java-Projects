@@ -11,8 +11,8 @@ public class Nil implements ImmutableList {
         return 0;
     }
     
-    //if appending a nil node, returns the other node
-    //if appending a cons node, returns that node
+    //probably have to make this return whatever other is
+    //everytime
     public ImmutableList append(final ImmutableList other){
         return other;
     }
